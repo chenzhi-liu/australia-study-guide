@@ -13,7 +13,9 @@ export default defineConfig({
     sidebar: [
       {
         text: '导读',
-        items: [{ text: '使用说明', link: '/' }]
+        items: [
+          { text: '使用说明', link: '/' },
+        ],
       },
       {
         text: '<b>§1</b> 学制、预算与前期规划',
@@ -64,7 +66,7 @@ export default defineConfig({
           { text: 'PDF 格式与文件命名', link: '/ch4#4-2' },
           { text: '核心申请材料', link: '/ch4#4-3' },
           { text: '材料翻译与公证', link: '/ch4#4-4' },
-          { text: 'AI 辅助留学的使用边界', link: '/ch4#4-5' },
+          { text: 'AI 辅助留学的使用条件', link: '/ch4#4-5' },
         ]
       },
       {
@@ -74,7 +76,7 @@ export default defineConfig({
           { text: '学生签证（Visa 500）申请与材料准备', link: '/ch5' },
           { text: 'Visa 500 的基本定义', link: '/ch5#5-1' },
           { text: '材料清单为何变化', link: '/ch5#5-2' },
-          { text: '签证代理的作用与边界', link: '/ch5#5-3' },
+          { text: '签证代理的作用', link: '/ch5#5-3' },
           { text: 'GS（Genuine Student）要求', link: '/ch5#5-4' },
           { text: '签证材料清单', link: '/ch5#5-5' },
         ]

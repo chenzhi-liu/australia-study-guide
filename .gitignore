@@ -1,4 +1,6 @@
 *.json
+!package.json
 cache
 dist
 node_modules
+.temp
