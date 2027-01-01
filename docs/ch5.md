@@ -96,7 +96,7 @@ GS 的重点很明确：移民局要判断你是不是一个**真实来读书的
 
 对于 500 签证，以下两项通常是绕不开的刚性材料：
 
-- **OSHC（海外学生健康保险）：** 全称 `Overseas Student Health Cover`。除极少数国籍例外外，国际学生通常都必须持有。你的 OSHC 需要覆盖你预期的签证周期，而不只是课程长度。你可以通过学校购买，也可以自行向保险公司购买。
+- **OSHC（海外学生健康保险）：** 全称 `Overseas Student Health Cover`。除极少数互惠豁免情形（如符合特定协定条件的比利时、挪威及部分瑞典学生）外，国际学生通常必须在整个持签期间维持有效 OSHC（对应 8501 签证条款）。你的 OSHC 需要覆盖预期的完整签证周期，而不只是课程长度。你可以通过学校购买，也可以自行向[联邦卫生部 OSHC 官方说明（仅英文）](https://www.privatehealth.gov.au/health_insurance/overseas/overseas_student_health_cover.htm)列出的获批保险公司购买；各获批机构保费与 500 转 485 签证按比例退费规则可辅助参考 [OSHC 公开数据对比（仅英文）](https://healthcovercompare.com.au/oshc-compare/)。
 
 - **体检信（HAP ID）：** 学生签证通常需要满足健康要求。你可以在递交后，或通过 `My Health Declarations` 提前生成 `HAP ID`，再去[官方指定体检中心（仅英文）](https://immi.homeaffairs.gov.au/help-support/meeting-our-requirements/health/arrange-your-health-examinations)完成体检。
 
